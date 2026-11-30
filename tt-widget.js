@@ -14,7 +14,7 @@
   const LOCKED = [5, 11];
   const DESC = {
     tt: 'Live timetable for a two-site school', tr: 'Course units linked criterion by criterion', wd: 'Checks 5 sites every morning',
-    gb: 'Co-op gym app with a live pixel gym', ft: 'Workout tracker and an idle dungeon game', lunch: 'Locked: lunch stays put',
+    gb: 'Co-op gym app with a live pixel gym', ft: 'Workout tracker, dungeon game, Python quest', lunch: 'Locked: lunch stays put',
     how: 'Plan, document, build, check', ex: 'Jobs, degree and skills', ct: 'Email, LinkedIn and CV', avail: 'Open to full-time developer roles'
   };
   const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
